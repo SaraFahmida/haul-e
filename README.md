@@ -1,5 +1,7 @@
 # Haul-E
 
+**[Open the live demo](https://haul-e-shara.convivialfoxglove2.chatgpt.site)** — Browser demo: meal planning, grocery lists, inventory and nutrition; live AI disabled.
+
 A personal meal-planning and kitchen-inventory application developed for a university Generative AI course (December 2026). Haul-E combines deterministic inventory operations with optional AI-assisted planning and a retrieval-augmented assistant.
 
 ## Features
