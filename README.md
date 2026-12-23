@@ -1,8 +1,19 @@
 # Haul-E
 
-Meal planning, groceries, kitchen inventory and a Gemini assistant with RAG. A university Generative AI group project (December 2026).
+A personal meal-planning and kitchen-inventory application developed for a university Generative AI course (December 2026). Haul-E combines deterministic inventory operations with optional AI-assisted planning and a retrieval-augmented assistant.
 
-This complete version includes the confirmation fix, 3 source-checked NHS recipe adaptations and zero-shot/few-shot comparison controls.
+## Features
+
+- **Weekly planning:** household preferences, meal scheduling, sample plans, and optional AI-generated plans.
+- **Groceries and inventory:** calculate ingredient shortages, manage stock and leftovers, and record shopping and cooking activity.
+- **AI assistant:** Gemini-powered chat and retrieval-augmented generation (RAG) over a 20-entry reference corpus; inventory changes require confirmation.
+- **Source-checked recipes:** three attributed NHS recipe adaptations with source links and explicit changes. Browse and add compatible recipes to a plan without an AI request.
+- **Nutrition estimates:** ingredient-based calculations using selected MEXT and USDA food-composition values, with data coverage and assumptions clearly labeled.
+- **Prompt comparison:** run zero-shot and few-shot experiments using the same task, model, retrieved context, schema, and validation criteria.
+
+## Technology
+
+React, TypeScript, Vite, Tailwind CSS, Express, Gemini API and browser-local persistence. Secrets stay in the server-side environment. Inventory logic and nutrition calculations are separate from AI-generated output.
 
 ## Run locally
 
@@ -10,28 +21,26 @@ Requirements: Node.js 22.12 or newer and npm.
 
 ```bash
 npm ci
-cp .env.example .env  # optional: configure your own Gemini API key for AI features
 npm run dev
 ```
 
-Open http://localhost:3000. Non-AI features work without a Gemini key; set your own key in the server-side .env to use AI chat, RAG, and generation. Never commit real API keys. See START-HERE.md for more information and the optional Mac launcher.
+Open http://localhost:3000. Non-AI features work without an API key. For AI chat and generation, copy `.env.example` to `.env` and set your **own** Gemini API key before starting the server. Do not commit real keys. See [START-HERE.md](START-HERE.md) for the walkthrough and optional Mac launcher.
 
-## Features and verification
+## Verification
 
-Weekly Plan → Source-checked recipes: browse ingredients, steps and source links, then add to an empty compatible plan slot without an API request. Enable the relevant meal slot in Preferences first. Saved time, spice and restriction checks apply.
+```bash
+npm run lint
+npm test
+npm run build
+```
 
-Weekly Plan → How this was made → Run zero-shot / few-shot comparison. Zero-shot has no worked examples; few-shot adds 3. The same fixed task, model, schema, retrieved context and validator apply. Neither condition uses a validation-repair retry. This live comparison consumes API quota. Open Exact prompts, outputs and validation evidence after the run. Synthetic examples are not live model results.
+The TypeScript check, all 44 automated tests, and production build passed. Tests use mocked Gemini responses; live provider availability was not tested. AI outputs require review, and ingredient-based nutrition values are estimates rather than medical advice.
 
-Commands: npm ci, npm run dev. Checks: npm run lint, npm test, npm run build.
+## Source documentation
 
-Recipes: source-checked adaptations with original links and explicit changes, human sign-off pending. Source recipes retain their original unknown nutrition metadata; a separate MEXT/USDA calculation shows explicitly labelled ingredient-based estimates where matches exist. Full audit: RECIPE-SOURCES.json. RAG corpus: 20 entries, including these 3 recipes.
+- [RAG implementation](WHERE-IS-RAG.md)
+- [Recipe source audit](RECIPE-SOURCES.json)
+- [Nutrition evidence and reproduction instructions](docs/nutrition/README.md)
+- [Verification details](VERIFICATION.md)
 
-New: friendlier Home, mobile quick navigation, meal search, local recipe illustrations and a sourced Nutrition dashboard. Start with UPDATE-NOTES.md; source evidence and download instructions are in docs/nutrition/README.md.
-
-## Attribution
-This was developed as a university group project. Source recipe and nutrition attribution appears in RECIPE-SOURCES.json, the RAG corpus, and the nutrition documentation.
-
-
-## Checks on the portfolio copy
-
-The TypeScript check, 44 automated tests, and production build passed on the recovered source. Live Gemini calls were not performed. Optional source-data reproduction requires downloading the two original nutrition archives as documented.
+Source recipe and nutrition attribution is retained in the source registry and documentation. The original nutrition archives are not bundled; the optional source-data audit can be reproduced by downloading them from the cited sources.

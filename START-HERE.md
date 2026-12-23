@@ -16,9 +16,9 @@ bash Run-Haul-E.command
 
 The launcher installs dependencies and opens http://localhost:3000. Keep Terminal open while using the app. If the browser does not open, enter that address yourself.
 
-API settings can be reused from your previous Downloads/HaulE-Local or Downloads/HaulE folder. Otherwise enter your Gemini key at the hidden prompt, or press Return to use non-AI features. No API key is included in this ZIP. Teammates can use their own key; their AI usage then belongs to that key's project.
+API settings can be reused from your previous Downloads/HaulE-Local or Downloads/HaulE folder. Otherwise enter your Gemini key at the hidden prompt, or press Return to use non-AI features. No API key is included in this ZIP. Other users can use their own key; API usage belongs to the associated project.
 
-Use the same browser and http://localhost:3000 to access existing browser data. Export a backup under Privacy & Settings before updating. Your browser data is not stored in this ZIP, and teammates will not automatically see your kitchen inventory.
+Use the same browser and http://localhost:3000 to access existing browser data. Export a backup under Privacy & Settings before updating. Your browser data is not stored in this ZIP, and other users will not automatically see your kitchen inventory.
 
 ## Try the interface
 
@@ -33,7 +33,7 @@ Use the same browser and http://localhost:3000 to access existing browser data. 
 
 Nutrition uses 41 MEXT ingredient matches and 1 USDA mustard-oil match. Missing matches stay unavailable; partial values are clearly labelled. Food varieties, brands and portion assumptions affect estimates. Nutrition browsing uses no AI tokens. AI chat and plan generation require a working key, internet and available Gemini quota.
 
-## Professor evidence
+## Technical documentation
 
 - Nutrition: docs/nutrition/README.md and links to the original MEXT workbook / USDA archive.
 - RAG: server/rag/corpusData.ts and server/rag/vectorStore.ts (20 reference entries).

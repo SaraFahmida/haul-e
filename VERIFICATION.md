@@ -11,4 +11,4 @@
 
 Source provenance does not validate recipe measurements. Values are ingredient-based estimates. Count-to-gram and liquid-density conversions are explicit app assumptions. Unsupported ingredients/units and unknown source cells are not replaced by zero. Dashboard totals show coverage and exclude recipes with incomplete ingredient matches.
 
-The app source-checked recipe registry and RAG corpus were not replaced by the teammate implementation. The nutrition dataset is separate from RAG and does not change its 20-reference count.
+The existing source-checked recipe registry and RAG corpus were preserved during this update. The nutrition dataset is separate from RAG and does not change its 20-reference count.

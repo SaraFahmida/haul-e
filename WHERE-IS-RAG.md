@@ -15,7 +15,7 @@ Start in the HaulE-Friendly project folder.
 
 The knowledge base is the information. RAG is the process that retrieves relevant information and passes it to Gemini when answering.
 
-Professor demonstration: open Ask Haul-E, ask a food-safety question, then expand Agent activity to show search_knowledge_base and inspect the cited sources. Source links alone are not proof of retrieval; the tool activity and retrieved source text show what was used.
+Demonstration: open Ask Haul-E, ask a food-safety question, then expand Agent activity to show search_knowledge_base and inspect the cited sources. Source links alone are not proof of retrieval; the tool activity and retrieved source text show what was used.
 
 ## Opening code on a Mac
 

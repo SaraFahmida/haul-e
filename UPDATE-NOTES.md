@@ -36,7 +36,7 @@ bash Run-Haul-E.command
 
 The launcher can reuse a key from Downloads/HaulE-Local or Downloads/HaulE on your computer. Otherwise it prompts for your key. No private API key or browser data is included in this ZIP.
 
-Keep Terminal open. Open http://localhost:3000. Nutrition is in the sidebar or bottom navigation. Under a recipe, expand “Sources, food matches & assumptions” to show the professor the evidence.
+Keep Terminal open. Open http://localhost:3000. Nutrition is in the sidebar or bottom navigation. Under a recipe, expand “Sources, food matches & assumptions” to review the source evidence.
 
 ## Cleaner display update
 
