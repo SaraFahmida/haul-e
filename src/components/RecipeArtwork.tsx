@@ -1,0 +1,8 @@
+import React from 'react';
+import type {DemoRecipe} from '../domain/types';
+/** Original local illustration: decorative, not a photograph of the finished recipe. */
+export function RecipeArtwork({recipe, large = false}: {recipe?: DemoRecipe; large?: boolean}) {
+  const ids = recipe?.ingredients.map(i=>i.ingredientId) ?? [];
+  const warm = ids.some(i=>/beef|lentil|chicken|tomato/.test(i));
+  return <div className={`recipe-art ${large ? 'recipe-art-large' : ''}`} aria-hidden="true" style={{background: warm ? '#EEE1CC' : '#DFE8D7'}}><svg viewBox="0 0 360 180" fill="none"><ellipse cx="180" cy="153" rx="117" ry="12" fill="#143022" opacity=".08"/><ellipse cx="180" cy="104" rx="106" ry="57" fill="#FDFBF6"/><ellipse cx="180" cy="100" rx="93" ry="47" fill={warm ? '#B86D3A' : '#69935B'}/><path d="M93 107c18 39 119 49 171-4-26 8-49-8-72-3-42 9-65-14-99 7Z" fill="#F2D9A3"/><path d="M147 61c-27 9-24 28-1 34 19 7 39-10 30-22-8-12-17-17-29-12Z" fill={warm ? '#DFAD68' : '#B8C778'}/><path d="M207 80c-16 4-22 22-8 30 19 11 42 0 38-14-3-12-16-19-30-16Z" fill={warm ? '#E2A66A' : '#DAE3A2'}/><path d="m120 85 13 7m65-27 10 5m27 45 12 5m-91 6 15 2" stroke="#F9E7B6" strokeWidth="5" strokeLinecap="round"/><path d="M166 89c-14-21-29-12-21-1 7 8 21 1 21 1Zm0 0c7-23 25-18 18-5-5 9-18 5-18 5Z" fill="#315D3C"/><path d="M222 61c-11-17-23-9-17 0 5 6 17 0 17 0Zm0 0c6-19 21-15 15-4-4 7-15 4-15 4Z" fill="#315D3C"/><circle cx="121" cy="114" r="7" fill="#BD553F"/><circle cx="220" cy="130" r="6" fill="#BD553F"/><path d="m45 43 20 92m-12-95 21 91" stroke="#926943" strokeWidth="4" strokeLinecap="round"/></svg><span>Recipe illustration</span></div>;
+}

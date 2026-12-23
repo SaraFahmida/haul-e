@@ -1,0 +1,64 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> react-example@0.0.0 test
+> node --import tsx --test tests/haul-e.test.ts tests/knowledge-base.test.ts tests/ui-load-sample-week.test.tsx tests/ui-user-journey.test.tsx tests/ai-rag.test.tsx tests/source-recipes-and-prompting.test.tsx tests/nutrition.test.tsx
+
+✔ Vector RAG returns full untruncated content, enforces cuisine filtering, and preserves partial disk indexing progress on failure (27.021246ms)
+✔ AI planner validator rejects allergen, bad units, and cross-cuisine Category A citations, runs 1 repair retry, and returns 422 without fallback (6.271662ms)
+✔ Gemini agent loop executes real tools with timings, strips thoughts, avoids duplicate questions & extra model calls after validated proposal, resolves today, and reports failedStep (8.535278ms)
+[Haul-E API] POST /api/ai/chat -> 200 route=food_safety tools=1 proposals=0 (0ms)
+[Haul-E API] POST /api/ai/chat -> 200 route=agent_tools tools=1 proposals=1 (1ms)
+[Haul-E API] POST /api/ai/chat -> 200 route=agent_tools tools=1 proposals=1 (0ms)
+[Haul-E API] POST /api/ai/chat -> 200 route=agent_tools tools=1 proposals=1 (0ms)
+✔ Full UI + Express E2E: Markdown rendering, Agent activity, Confirm/Cancel cards, stale rejection, and AI Plan acceptance (1541.553691ms)
+[Haul-E API] POST /api/ai/chat -> status=503 (upstream=503) code=GEMINI_UNAVAILABLE step=gemini_tool_planning (0ms)
+[Haul-E API] POST /api/ai/chat -> status=424 (upstream=503) code=GEMINI_UNAVAILABLE step=gemini_tool_planning (0ms)
+[Haul-E API] POST /api/ai/chat -> status=424 (upstream=503) code=GEMINI_UNAVAILABLE step=gemini_tool_planning (0ms)
+✔ Express /api/* returns JSON on unknown routes, malformed JSON, and Gemini 503 errors, and fetchJsonApi distinguishes HTML fallback from 404 and Gemini 503 (21.345276ms)
+✔ 1. 2 x 500 g package purchase adds exactly 1000 g to inventory (4.236953ms)
+✔ 2. 1000 g minus 300 g leaves exactly 700 g (24.054695ms)
+✔ 3. Duplicate purchase confirmation ID does not add the same batch twice (0.380591ms)
+✔ 4. Duplicate cooking confirmation ID does not deduct twice (0.686923ms)
+✔ 5. Insufficient stock produces zero partial deductions (atomic rollback) (0.442913ms)
+✔ 6. Undo cooking restores stock once and never twice (1.107322ms)
+✔ 7. Unit compatibility: kg->g and l->ml succeed; g->ml, cups->g, count->g reject (0.189479ms)
+✔ 8. Weekly ingredient aggregation sums across events and scaled servings and keeps owned items visible (2.121026ms)
+✔ 9. Leftovers decrement prepared portions only and never deduct raw ingredients again (0.72599ms)
+✔ 10. Export / import round trip preserves state and rejects invalid schemas (1.220618ms)
+✔ Extra: Expired lots are never silently selected for cooking deduction and manual correction undo works once (0.846557ms)
+✔ Sample week 7-day plan selects 14 varied non-repeating recipes respecting saved preferences and recalculates groceries (1.60862ms)
+✔ Sample week strictly enforces exclusions/restrictions and explains catalogue limitations instead of silently ignoring them (0.776444ms)
+✔ 14. Remaining grocery requirements after cooking, undo cooking, and genuine uncooked shortages (3.145235ms)
+✔ Source-checked recipe library is populated, keeps samples intact, and preserves saved user data (6.629519ms)
+✔ Valid verified recipe passes validation with unknown dietary/allergen and unknown nutrition preserved as null (0.656207ms)
+✔ Validator rejects duplicate verified IDs and collisions with sample recipe IDs (0.53642ms)
+✔ Validator rejects invalid ingredient quantities, incompatible units, and missing canonical references (0.418877ms)
+✔ Validator enforces source attribution fields, valid HTTP(S) URL, calendar date, and license notes (0.31886ms)
+✔ Validator enforces unknown nutrition must remain null (never zero) and requires basis + source when present (0.607075ms)
+✔ Validator enforces dietary/allergen unknown consistency and sourced facts vs project adaptations (0.257088ms)
+✔ MEXT estimate scales actual ingredient grams and servings, never trusts sample/AI nutrition (2.161475ms)
+✔ Unknown ingredients/units never become zero or a full calorie total (0.40697ms)
+✔ Volume and count conversions are explicit assumptions, not hidden equivalence (0.48169ms)
+✔ Missing source nutrient cells and invalid servings remain unavailable (0.233575ms)
+✔ Every nutrition mapping has a real source code, traceable identity and numeric nonnegative macros (0.536911ms)
+✔ Nutrition screen does not call APIs or mutate stock; incomplete recipes excluded from totals (12.415244ms)
+✔ Recipe view exposes the exact food code, calculation basis and conversion assumptions (19.659124ms)
+✔ Chat weekly-plan tool exposes the same sourced nutrition and never sample/AI calorie values (198.231441ms)
+✔ User can open Nutrition from Home without AI calls or changing existing saved inventory (1235.308854ms)
+✔ 3 source-checked records have valid ingredients, honest nutrition/review status, and linked RAG entries (2.181785ms)
+✔ Source recipe can be planned without AI, survives export, respects restrictions, and never replaces existing meals (9.589861ms)
+✔ Zero-shot has no demonstrations; few-shot adds 3 valid synthetic examples to the identical actual request (2.603046ms)
+✔ Controlled shot comparison records prompts/raw outputs and does not repair either result (mocked Gemini) (35.974519ms)
+✔ UI Load sample week explains changes before replacing stale 7-day plan and preserves inventory, purchases, and cooking history (459.773764ms)
+✔ UI Load sample week preserves cooked meals in the week and shows limitation notice when catalogue matches are scarce (86.659947ms)
+✔ Guided 4-step journey: Validation guard -> Save & Continue auto-advance + scroll -> Review Weekly Plan -> Partial Groceries -> Cook & Undo -> Back nav (1125.481288ms)
+✔ UI regression: full-week stocked -> cooking keeps Groceries complete -> Undo restores Still to Cook -> genuine uncooked shortage displays accurately (118.872062ms)
+✔ UI regression: genuine shortage on an uncooked meal displays without re-counting already-cooked meals (50.270459ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 44
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3729.383618

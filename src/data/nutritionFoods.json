@@ -1,0 +1,1085 @@
+{
+  "source": {
+    "title": "MEXT Standard Tables of Food Composition in Japan (8th revised edition), Supplement 2023; corrected 27 March 2026",
+    "publisher": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+    "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html",
+    "downloadUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+    "usageUrl": "https://www.mext.go.jp/en/other/title01/detail01/1375290.htm",
+    "accessedAt": "2026-12-08",
+    "sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+    "basis": "Per 100 g edible portion. Values extracted and selected by Haul-E; recipe calculations and conversions are not MEXT-certified.",
+    "columns": {
+      "calories": "ENERC_KCAL",
+      "proteinG": "PROT-",
+      "fatG": "FAT-",
+      "carbsG": "CHOCDF-",
+      "fiberG": "FIB-",
+      "sodiumMg": "NA"
+    },
+    "missingValues": "Tr and non-numeric cells stay unknown; parenthesized numeric estimates retain the source numeric value."
+  },
+  "foods": {
+    "chicken_breast": {
+      "foodCode": "11220",
+      "foodName": "Chicken breast, skinless, raw",
+      "originalFoodName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮なし　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 105,
+        "proteinG": 23.3,
+        "carbsG": 0.1,
+        "fatG": 1.9,
+        "fiberG": 0.0,
+        "sodiumMg": 45
+      },
+      "sourceValues": {
+        "calories": 105,
+        "proteinG": 23.3,
+        "carbsG": 0.1,
+        "fatG": 1.9,
+        "fiberG": "(0)",
+        "sodiumMg": 45
+      },
+      "sourceId": "mext"
+    },
+    "salmon_fillet": {
+      "foodCode": "10134",
+      "foodName": "Chum salmon, raw",
+      "originalFoodName": "＜魚類＞　（さけ・ます類）　しろさけ　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses chum salmon as a generic salmon proxy; species and fat content vary.",
+      "per100g": {
+        "calories": 124,
+        "proteinG": 22.3,
+        "carbsG": 0.1,
+        "fatG": 4.1,
+        "fiberG": 0.0,
+        "sodiumMg": 66
+      },
+      "sourceValues": {
+        "calories": 124,
+        "proteinG": 22.3,
+        "carbsG": 0.1,
+        "fatG": 4.1,
+        "fiberG": "(0)",
+        "sodiumMg": 66
+      },
+      "sourceId": "mext"
+    },
+    "beef_strips": {
+      "foodCode": "11077",
+      "foodName": "Imported beef round, lean, raw",
+      "originalFoodName": "＜畜肉類＞　うし　［輸入牛肉］　もも　赤肉　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses lean beef round as a proxy; actual cut and fat content vary.",
+      "per100g": {
+        "calories": 117,
+        "proteinG": 21.2,
+        "carbsG": 0.4,
+        "fatG": 4.3,
+        "fiberG": 0.0,
+        "sodiumMg": 44
+      },
+      "sourceValues": {
+        "calories": 117,
+        "proteinG": 21.2,
+        "carbsG": 0.4,
+        "fatG": 4.3,
+        "fiberG": "(0)",
+        "sodiumMg": 44
+      },
+      "sourceId": "mext"
+    },
+    "firm_tofu": {
+      "foodCode": "04032",
+      "foodName": "Firm tofu",
+      "originalFoodName": "だいず　［豆腐・油揚げ類］　木綿豆腐",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 73,
+        "proteinG": 7.0,
+        "carbsG": 1.5,
+        "fatG": 4.9,
+        "fiberG": 1.1,
+        "sodiumMg": 9
+      },
+      "sourceValues": {
+        "calories": 73,
+        "proteinG": "7.0",
+        "carbsG": 1.5,
+        "fatG": 4.9,
+        "fiberG": 1.1,
+        "sodiumMg": 9
+      },
+      "sourceId": "mext"
+    },
+    "red_lentils": {
+      "foodCode": "04073",
+      "foodName": "Lentils, dry",
+      "originalFoodName": "レンズまめ　全粒　乾",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses generic dry lentils as a proxy for red lentils.",
+      "per100g": {
+        "calories": 313,
+        "proteinG": 23.2,
+        "carbsG": 60.7,
+        "fatG": 1.5,
+        "fiberG": 16.7,
+        "sodiumMg": null
+      },
+      "sourceValues": {
+        "calories": 313,
+        "proteinG": 23.2,
+        "carbsG": 60.7,
+        "fatG": 1.5,
+        "fiberG": 16.7,
+        "sodiumMg": "Tr"
+      },
+      "sourceId": "mext"
+    },
+    "chickpeas_dry": {
+      "foodCode": "04065",
+      "foodName": "Chickpeas, dry",
+      "originalFoodName": "ひよこまめ　全粒　乾",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 336,
+        "proteinG": 20.0,
+        "carbsG": 61.5,
+        "fatG": 5.2,
+        "fiberG": 16.3,
+        "sodiumMg": 17
+      },
+      "sourceValues": {
+        "calories": 336,
+        "proteinG": "20.0",
+        "carbsG": 61.5,
+        "fatG": 5.2,
+        "fiberG": 16.3,
+        "sodiumMg": 17
+      },
+      "sourceId": "mext"
+    },
+    "eggs": {
+      "foodCode": "12004",
+      "foodName": "Whole egg, raw",
+      "originalFoodName": "鶏卵　全卵　生",
+      "inputUnit": "count",
+      "gramsPerUnit": 50,
+      "assumptionNote": "Assumed 50 g edible whole egg per egg; egg sizes vary.",
+      "per100g": {
+        "calories": 142,
+        "proteinG": 12.2,
+        "carbsG": 0.4,
+        "fatG": 10.2,
+        "fiberG": 0.0,
+        "sodiumMg": 140
+      },
+      "sourceValues": {
+        "calories": 142,
+        "proteinG": 12.2,
+        "carbsG": 0.4,
+        "fatG": 10.2,
+        "fiberG": "0",
+        "sodiumMg": 140
+      },
+      "sourceId": "mext"
+    },
+    "basmati_rice": {
+      "foodCode": "01152",
+      "foodName": "Indica white rice, dry",
+      "originalFoodName": "こめ　［水稲穀粒］　精白米　インディカ米",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses dry indica rice as a proxy for basmati; recipe grams are assumed dry.",
+      "per100g": {
+        "calories": 347,
+        "proteinG": 7.4,
+        "carbsG": 77.7,
+        "fatG": 0.9,
+        "fiberG": 0.5,
+        "sodiumMg": 1
+      },
+      "sourceValues": {
+        "calories": 347,
+        "proteinG": 7.4,
+        "carbsG": 77.7,
+        "fatG": 0.9,
+        "fiberG": 0.5,
+        "sodiumMg": 1
+      },
+      "sourceId": "mext"
+    },
+    "japanese_short_grain_rice": {
+      "foodCode": "01083",
+      "foodName": "Japonica white rice, dry",
+      "originalFoodName": "こめ　［水稲穀粒］　精白米　うるち米",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 342,
+        "proteinG": 6.1,
+        "carbsG": 77.6,
+        "fatG": 0.9,
+        "fiberG": 0.5,
+        "sodiumMg": 1
+      },
+      "sourceValues": {
+        "calories": 342,
+        "proteinG": 6.1,
+        "carbsG": 77.6,
+        "fatG": 0.9,
+        "fiberG": 0.5,
+        "sodiumMg": 1
+      },
+      "sourceId": "mext"
+    },
+    "rolled_oats": {
+      "foodCode": "01004",
+      "foodName": "Oatmeal",
+      "originalFoodName": "えんばく　オートミール",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 350,
+        "proteinG": 13.7,
+        "carbsG": 69.1,
+        "fatG": 5.7,
+        "fiberG": 9.4,
+        "sodiumMg": 3
+      },
+      "sourceValues": {
+        "calories": 350,
+        "proteinG": 13.7,
+        "carbsG": 69.1,
+        "fatG": 5.7,
+        "fiberG": 9.4,
+        "sodiumMg": 3
+      },
+      "sourceId": "mext"
+    },
+    "whole_wheat_atta": {
+      "foodCode": "01023",
+      "foodName": "Whole wheat flour",
+      "originalFoodName": "こむぎ　［小麦粉］　強力粉　全粒粉",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses whole wheat flour as a proxy for atta.",
+      "per100g": {
+        "calories": 320,
+        "proteinG": 12.8,
+        "carbsG": 68.2,
+        "fatG": 2.9,
+        "fiberG": 11.2,
+        "sodiumMg": 2
+      },
+      "sourceValues": {
+        "calories": 320,
+        "proteinG": 12.8,
+        "carbsG": 68.2,
+        "fatG": 2.9,
+        "fiberG": 11.2,
+        "sodiumMg": 2
+      },
+      "sourceId": "mext"
+    },
+    "udon_noodles": {
+      "foodCode": "01038",
+      "foodName": "Udon, fresh uncooked",
+      "originalFoodName": "こむぎ　［うどん・そうめん類］　うどん　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Assumes the fresh noodle weight is uncooked, not a boiled ready-to-eat pack.",
+      "per100g": {
+        "calories": 249,
+        "proteinG": 6.1,
+        "carbsG": 56.8,
+        "fatG": 0.6,
+        "fiberG": 3.6,
+        "sodiumMg": 1000
+      },
+      "sourceValues": {
+        "calories": 249,
+        "proteinG": 6.1,
+        "carbsG": 56.8,
+        "fatG": 0.6,
+        "fiberG": "(3.6)",
+        "sodiumMg": 1000
+      },
+      "sourceId": "mext"
+    },
+    "onion": {
+      "foodCode": "06153",
+      "foodName": "Onion, raw",
+      "originalFoodName": "（たまねぎ類）　たまねぎ　りん茎　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 33,
+        "proteinG": 1.0,
+        "carbsG": 8.4,
+        "fatG": 0.1,
+        "fiberG": 1.5,
+        "sodiumMg": 2
+      },
+      "sourceValues": {
+        "calories": 33,
+        "proteinG": "1.0",
+        "carbsG": 8.4,
+        "fatG": 0.1,
+        "fiberG": 1.5,
+        "sodiumMg": 2
+      },
+      "sourceId": "mext"
+    },
+    "tomato": {
+      "foodCode": "06182",
+      "foodName": "Tomato, raw",
+      "originalFoodName": "（トマト類）　赤色トマト　果実　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 20,
+        "proteinG": 0.7,
+        "carbsG": 4.7,
+        "fatG": 0.1,
+        "fiberG": 1.0,
+        "sodiumMg": 3
+      },
+      "sourceValues": {
+        "calories": 20,
+        "proteinG": 0.7,
+        "carbsG": 4.7,
+        "fatG": 0.1,
+        "fiberG": "1.0",
+        "sodiumMg": 3
+      },
+      "sourceId": "mext"
+    },
+    "potato": {
+      "foodCode": "02017",
+      "foodName": "Potato, peeled, raw",
+      "originalFoodName": "＜いも類＞　じゃがいも　塊茎　皮なし　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 59,
+        "proteinG": 1.8,
+        "carbsG": 17.3,
+        "fatG": 0.1,
+        "fiberG": 8.9,
+        "sodiumMg": 1
+      },
+      "sourceValues": {
+        "calories": 59,
+        "proteinG": 1.8,
+        "carbsG": 17.3,
+        "fatG": 0.1,
+        "fiberG": 8.9,
+        "sodiumMg": 1
+      },
+      "sourceId": "mext"
+    },
+    "spinach": {
+      "foodCode": "06267",
+      "foodName": "Spinach, raw, annual average",
+      "originalFoodName": "ほうれんそう　葉　通年平均　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 18,
+        "proteinG": 2.2,
+        "carbsG": 3.1,
+        "fatG": 0.4,
+        "fiberG": 2.8,
+        "sodiumMg": 16
+      },
+      "sourceValues": {
+        "calories": 18,
+        "proteinG": 2.2,
+        "carbsG": 3.1,
+        "fatG": 0.4,
+        "fiberG": 2.8,
+        "sodiumMg": 16
+      },
+      "sourceId": "mext"
+    },
+    "broccoli": {
+      "foodCode": "06263",
+      "foodName": "Broccoli, raw",
+      "originalFoodName": "ブロッコリー　花序　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 37,
+        "proteinG": 5.4,
+        "carbsG": 6.6,
+        "fatG": 0.6,
+        "fiberG": 5.1,
+        "sodiumMg": 7
+      },
+      "sourceValues": {
+        "calories": 37,
+        "proteinG": 5.4,
+        "carbsG": 6.6,
+        "fatG": 0.6,
+        "fiberG": 5.1,
+        "sodiumMg": 7
+      },
+      "sourceId": "mext"
+    },
+    "cauliflower": {
+      "foodCode": "06054",
+      "foodName": "Cauliflower, raw",
+      "originalFoodName": "カリフラワー　花序　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 28,
+        "proteinG": 3.0,
+        "carbsG": 5.2,
+        "fatG": 0.1,
+        "fiberG": 2.9,
+        "sodiumMg": 8
+      },
+      "sourceValues": {
+        "calories": 28,
+        "proteinG": "3.0",
+        "carbsG": 5.2,
+        "fatG": 0.1,
+        "fiberG": 2.9,
+        "sodiumMg": 8
+      },
+      "sourceId": "mext"
+    },
+    "banana": {
+      "foodCode": "07107",
+      "foodName": "Banana, raw",
+      "originalFoodName": "バナナ　生",
+      "inputUnit": "count",
+      "gramsPerUnit": 90,
+      "assumptionNote": "Assumed 90 g edible banana per fruit; fruit sizes vary.",
+      "per100g": {
+        "calories": 93,
+        "proteinG": 1.1,
+        "carbsG": 22.5,
+        "fatG": 0.2,
+        "fiberG": 1.1,
+        "sodiumMg": null
+      },
+      "sourceValues": {
+        "calories": 93,
+        "proteinG": 1.1,
+        "carbsG": 22.5,
+        "fatG": 0.2,
+        "fiberG": 1.1,
+        "sodiumMg": "Tr"
+      },
+      "sourceId": "mext"
+    },
+    "garlic_bulb": {
+      "foodCode": "06223",
+      "foodName": "Garlic, raw",
+      "originalFoodName": "（にんにく類）　にんにく　りん茎　生",
+      "inputUnit": "count",
+      "gramsPerUnit": 30,
+      "assumptionNote": "Assumed 30 g edible garlic per bulb; bulb sizes vary.",
+      "per100g": {
+        "calories": 129,
+        "proteinG": 6.4,
+        "carbsG": 27.5,
+        "fatG": 0.9,
+        "fiberG": 6.2,
+        "sodiumMg": 8
+      },
+      "sourceValues": {
+        "calories": 129,
+        "proteinG": 6.4,
+        "carbsG": 27.5,
+        "fatG": 0.9,
+        "fiberG": 6.2,
+        "sodiumMg": 8
+      },
+      "sourceId": "mext"
+    },
+    "ginger_root": {
+      "foodCode": "06103",
+      "foodName": "Ginger, peeled, raw",
+      "originalFoodName": "（しょうが類）　しょうが　根茎　皮なし　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 28,
+        "proteinG": 0.9,
+        "carbsG": 6.6,
+        "fatG": 0.3,
+        "fiberG": 2.1,
+        "sodiumMg": 6
+      },
+      "sourceValues": {
+        "calories": 28,
+        "proteinG": 0.9,
+        "carbsG": 6.6,
+        "fatG": 0.3,
+        "fiberG": 2.1,
+        "sodiumMg": 6
+      },
+      "sourceId": "mext"
+    },
+    "milk": {
+      "foodCode": "13003",
+      "foodName": "Whole milk",
+      "originalFoodName": "＜牛乳及び乳製品＞　（液状乳類）　普通牛乳",
+      "inputUnit": "ml",
+      "gramsPerUnit": 1.03,
+      "assumptionNote": "Assumed density 1.03 g/ml; use a product label for precise values.",
+      "per100g": {
+        "calories": 61,
+        "proteinG": 3.3,
+        "carbsG": 4.8,
+        "fatG": 3.8,
+        "fiberG": 0.0,
+        "sodiumMg": 41
+      },
+      "sourceValues": {
+        "calories": 61,
+        "proteinG": 3.3,
+        "carbsG": 4.8,
+        "fatG": 3.8,
+        "fiberG": "(0)",
+        "sodiumMg": 41
+      },
+      "sourceId": "mext"
+    },
+    "plain_yogurt": {
+      "foodCode": "13025",
+      "foodName": "Yogurt, whole milk, unsweetened",
+      "originalFoodName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　全脂無糖",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 56,
+        "proteinG": 3.6,
+        "carbsG": 4.9,
+        "fatG": 3.0,
+        "fiberG": 0.0,
+        "sodiumMg": 48
+      },
+      "sourceValues": {
+        "calories": 56,
+        "proteinG": 3.6,
+        "carbsG": 4.9,
+        "fatG": "3.0",
+        "fiberG": "(0)",
+        "sodiumMg": 48
+      },
+      "sourceId": "mext"
+    },
+    "vegetable_oil": {
+      "foodCode": "14008",
+      "foodName": "Rapeseed oil",
+      "originalFoodName": "（植物油脂類）　なたね油",
+      "inputUnit": "ml",
+      "gramsPerUnit": 0.92,
+      "assumptionNote": "Assumed density 0.92 g/ml; rapeseed oil is a proxy for unspecified neutral oil.",
+      "per100g": {
+        "calories": 887,
+        "proteinG": 0.0,
+        "carbsG": 0.0,
+        "fatG": 100,
+        "fiberG": 0.0,
+        "sodiumMg": 0.0
+      },
+      "sourceValues": {
+        "calories": 887,
+        "proteinG": "0",
+        "carbsG": "0",
+        "fatG": 100,
+        "fiberG": "0",
+        "sodiumMg": "0"
+      },
+      "sourceId": "mext"
+    },
+    "sesame_oil": {
+      "foodCode": "14002",
+      "foodName": "Sesame oil",
+      "originalFoodName": "（植物油脂類）　ごま油",
+      "inputUnit": "ml",
+      "gramsPerUnit": 0.92,
+      "assumptionNote": "Assumed density 0.92 g/ml.",
+      "per100g": {
+        "calories": 890,
+        "proteinG": 0.0,
+        "carbsG": 0.0,
+        "fatG": 100,
+        "fiberG": 0.0,
+        "sodiumMg": null
+      },
+      "sourceValues": {
+        "calories": 890,
+        "proteinG": "0",
+        "carbsG": "0",
+        "fatG": 100,
+        "fiberG": "0",
+        "sodiumMg": "Tr"
+      },
+      "sourceId": "mext"
+    },
+    "soy_sauce": {
+      "foodCode": "17007",
+      "foodName": "Soy sauce, regular koikuchi",
+      "originalFoodName": "＜調味料類＞　（しょうゆ類）　こいくちしょうゆ",
+      "inputUnit": "ml",
+      "gramsPerUnit": 1.16,
+      "assumptionNote": "Assumed density 1.16 g/ml; brands and reduced-salt products vary.",
+      "per100g": {
+        "calories": 76,
+        "proteinG": 7.7,
+        "carbsG": 7.9,
+        "fatG": 0.0,
+        "fiberG": null,
+        "sodiumMg": 5700
+      },
+      "sourceValues": {
+        "calories": 76,
+        "proteinG": 7.7,
+        "carbsG": 7.9,
+        "fatG": "0",
+        "fiberG": "(Tr)",
+        "sodiumMg": 5700
+      },
+      "sourceId": "mext"
+    },
+    "miso_paste": {
+      "foodCode": "17044",
+      "foodName": "Sweet rice miso",
+      "originalFoodName": "＜調味料類＞　（みそ類）　米みそ　甘みそ",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses sweet rice miso as a proxy for white miso; brands vary.",
+      "per100g": {
+        "calories": 206,
+        "proteinG": 9.7,
+        "carbsG": 37.9,
+        "fatG": 3.0,
+        "fiberG": 5.6,
+        "sodiumMg": 2400
+      },
+      "sourceValues": {
+        "calories": 206,
+        "proteinG": 9.7,
+        "carbsG": 37.9,
+        "fatG": "3.0",
+        "fiberG": 5.6,
+        "sodiumMg": 2400
+      },
+      "sourceId": "mext"
+    },
+    "roasted_peanuts": {
+      "foodCode": "05035",
+      "foodName": "Peanuts, roasted",
+      "originalFoodName": "らっかせい　大粒種　いり",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 613,
+        "proteinG": 25.0,
+        "carbsG": 21.3,
+        "fatG": 49.6,
+        "fiberG": 11.4,
+        "sodiumMg": 2
+      },
+      "sourceValues": {
+        "calories": 613,
+        "proteinG": "25.0",
+        "carbsG": 21.3,
+        "fatG": 49.6,
+        "fiberG": 11.4,
+        "sodiumMg": 2
+      },
+      "sourceId": "mext"
+    },
+    "olive_oil": {
+      "foodCode": "14001",
+      "foodName": "Olive oil",
+      "originalFoodName": "（植物油脂類）　オリーブ油",
+      "inputUnit": "ml",
+      "gramsPerUnit": 0.92,
+      "assumptionNote": "Assumed density 0.92 g/ml.",
+      "per100g": {
+        "calories": 894,
+        "proteinG": 0.0,
+        "carbsG": 0.0,
+        "fatG": 100,
+        "fiberG": 0.0,
+        "sodiumMg": null
+      },
+      "sourceValues": {
+        "calories": 894,
+        "proteinG": "0",
+        "carbsG": "0",
+        "fatG": 100,
+        "fiberG": "0",
+        "sodiumMg": "Tr"
+      },
+      "sourceId": "mext"
+    },
+    "bell_pepper": {
+      "foodCode": "06247",
+      "foodName": "Red bell pepper, raw",
+      "originalFoodName": "（ピーマン類）　赤ピーマン　果実　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses red bell pepper as a proxy for mixed bell pepper colours.",
+      "per100g": {
+        "calories": 28,
+        "proteinG": 1.0,
+        "carbsG": 7.2,
+        "fatG": 0.2,
+        "fiberG": 1.6,
+        "sodiumMg": null
+      },
+      "sourceValues": {
+        "calories": 28,
+        "proteinG": "1.0",
+        "carbsG": 7.2,
+        "fatG": 0.2,
+        "fiberG": 1.6,
+        "sodiumMg": "Tr"
+      },
+      "sourceId": "mext"
+    },
+    "lime": {
+      "foodCode": "07145",
+      "foodName": "Lime juice, raw",
+      "originalFoodName": "（かんきつ類）　ライム　果汁　生",
+      "inputUnit": "count",
+      "gramsPerUnit": 30,
+      "assumptionNote": "Assumed 30 g juice per lime; zest and pulp are not included.",
+      "per100g": {
+        "calories": 39,
+        "proteinG": 0.4,
+        "carbsG": 9.3,
+        "fatG": 0.1,
+        "fiberG": 0.2,
+        "sodiumMg": 1
+      },
+      "sourceValues": {
+        "calories": 39,
+        "proteinG": 0.4,
+        "carbsG": 9.3,
+        "fatG": 0.1,
+        "fiberG": 0.2,
+        "sodiumMg": 1
+      },
+      "sourceId": "mext"
+    },
+    "avocado": {
+      "foodCode": "07006",
+      "foodName": "Avocado, raw",
+      "originalFoodName": "アボカド　生",
+      "inputUnit": "count",
+      "gramsPerUnit": 140,
+      "assumptionNote": "Assumed 140 g edible avocado per fruit; fruit sizes vary.",
+      "per100g": {
+        "calories": 176,
+        "proteinG": 2.1,
+        "carbsG": 7.9,
+        "fatG": 17.5,
+        "fiberG": 5.6,
+        "sodiumMg": 7
+      },
+      "sourceValues": {
+        "calories": 176,
+        "proteinG": 2.1,
+        "carbsG": 7.9,
+        "fatG": 17.5,
+        "fiberG": 5.6,
+        "sodiumMg": 7
+      },
+      "sourceId": "mext"
+    },
+    "cilantro": {
+      "foodCode": "06385",
+      "foodName": "Coriander leaves, raw",
+      "originalFoodName": "コリアンダー　葉　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 18,
+        "proteinG": 1.4,
+        "carbsG": 4.6,
+        "fatG": 0.4,
+        "fiberG": 4.2,
+        "sodiumMg": 4
+      },
+      "sourceValues": {
+        "calories": 18,
+        "proteinG": 1.4,
+        "carbsG": 4.6,
+        "fatG": 0.4,
+        "fiberG": 4.2,
+        "sodiumMg": 4
+      },
+      "sourceId": "mext"
+    },
+    "pasta_dry": {
+      "foodCode": "01063",
+      "foodName": "Macaroni / spaghetti, dry",
+      "originalFoodName": "こむぎ　［マカロニ・スパゲッティ類］　マカロニ・スパゲッティ　乾",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 347,
+        "proteinG": 12.9,
+        "carbsG": 73.1,
+        "fatG": 1.8,
+        "fiberG": 5.4,
+        "sodiumMg": 1
+      },
+      "sourceValues": {
+        "calories": 347,
+        "proteinG": 12.9,
+        "carbsG": 73.1,
+        "fatG": 1.8,
+        "fiberG": 5.4,
+        "sodiumMg": 1
+      },
+      "sourceId": "mext"
+    },
+    "cod_fillet": {
+      "foodCode": "10205",
+      "foodName": "Pacific cod, raw",
+      "originalFoodName": "＜魚類＞　（たら類）　まだら　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 72,
+        "proteinG": 17.6,
+        "carbsG": 0.1,
+        "fatG": 0.2,
+        "fiberG": 0.0,
+        "sodiumMg": 110
+      },
+      "sourceValues": {
+        "calories": 72,
+        "proteinG": 17.6,
+        "carbsG": 0.1,
+        "fatG": 0.2,
+        "fiberG": "(0)",
+        "sodiumMg": 110
+      },
+      "sourceId": "mext"
+    },
+    "kale": {
+      "foodCode": "06080",
+      "foodName": "Kale, raw",
+      "originalFoodName": "ケール　葉　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 26,
+        "proteinG": 2.1,
+        "carbsG": 5.6,
+        "fatG": 0.4,
+        "fiberG": 3.7,
+        "sodiumMg": 9
+      },
+      "sourceValues": {
+        "calories": 26,
+        "proteinG": 2.1,
+        "carbsG": 5.6,
+        "fatG": 0.4,
+        "fiberG": 3.7,
+        "sodiumMg": 9
+      },
+      "sourceId": "mext"
+    },
+    "carrot": {
+      "foodCode": "06214",
+      "foodName": "Carrot, peeled, raw",
+      "originalFoodName": "（にんじん類）　にんじん　根　皮なし　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 32,
+        "proteinG": 0.7,
+        "carbsG": 8.8,
+        "fatG": 0.2,
+        "fiberG": 2.8,
+        "sodiumMg": 24
+      },
+      "sourceValues": {
+        "calories": 32,
+        "proteinG": 0.7,
+        "carbsG": 8.8,
+        "fatG": 0.2,
+        "fiberG": 2.8,
+        "sodiumMg": 24
+      },
+      "sourceId": "mext"
+    },
+    "cabbage": {
+      "foodCode": "06061",
+      "foodName": "Green cabbage, raw",
+      "originalFoodName": "（キャベツ類）　キャベツ　結球葉　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 23,
+        "proteinG": 1.2,
+        "carbsG": 5.2,
+        "fatG": 0.1,
+        "fiberG": 1.8,
+        "sodiumMg": 5
+      },
+      "sourceValues": {
+        "calories": 23,
+        "proteinG": 1.2,
+        "carbsG": 5.2,
+        "fatG": 0.1,
+        "fiberG": 1.8,
+        "sodiumMg": 5
+      },
+      "sourceId": "mext"
+    },
+    "cheddar_cheese": {
+      "foodCode": "13037",
+      "foodName": "Cheddar cheese",
+      "originalFoodName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　チェダー",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "",
+      "per100g": {
+        "calories": 390,
+        "proteinG": 25.7,
+        "carbsG": 1.4,
+        "fatG": 33.8,
+        "fiberG": 0.0,
+        "sodiumMg": 800
+      },
+      "sourceValues": {
+        "calories": 390,
+        "proteinG": 25.7,
+        "carbsG": 1.4,
+        "fatG": 33.8,
+        "fiberG": "(0)",
+        "sodiumMg": 800
+      },
+      "sourceId": "mext"
+    },
+    "kimchi": {
+      "foodCode": "06236",
+      "foodName": "Chinese cabbage kimchi",
+      "originalFoodName": "はくさい　漬物　キムチ",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses Chinese cabbage kimchi; recipes and brands vary.",
+      "per100g": {
+        "calories": 27,
+        "proteinG": 2.3,
+        "carbsG": 5.4,
+        "fatG": 0.1,
+        "fiberG": 2.2,
+        "sodiumMg": 1100
+      },
+      "sourceValues": {
+        "calories": 27,
+        "proteinG": 2.3,
+        "carbsG": 5.4,
+        "fatG": 0.1,
+        "fiberG": 2.2,
+        "sodiumMg": 1100
+      },
+      "sourceId": "mext"
+    },
+    "prawn_shrimp": {
+      "foodCode": "10415",
+      "foodName": "Whiteleg shrimp, farmed, raw",
+      "originalFoodName": "＜えび・かに類＞　（えび類）　バナメイえび　養殖　生",
+      "inputUnit": "g",
+      "gramsPerUnit": 1,
+      "assumptionNote": "Uses farmed whiteleg shrimp as a proxy for peeled prawns / shrimp; species vary. Weight is assumed edible flesh.",
+      "per100g": {
+        "calories": 82,
+        "proteinG": 19.6,
+        "carbsG": 0.7,
+        "fatG": 0.6,
+        "fiberG": 0.0,
+        "sodiumMg": 140
+      },
+      "sourceValues": {
+        "calories": 82,
+        "proteinG": 19.6,
+        "carbsG": 0.7,
+        "fatG": 0.6,
+        "fiberG": "(0)",
+        "sodiumMg": 140
+      },
+      "sourceId": "mext"
+    },
+    "mustard_oil": {
+      "sourceId": "usda",
+      "foodCode": "04583",
+      "foodName": "Mustard oil",
+      "originalFoodName": "Oil, mustard",
+      "inputUnit": "ml",
+      "gramsPerUnit": 0.92,
+      "assumptionNote": "Assumed density 0.92 g/ml; this is an app conversion assumption, not a USDA volume measurement. Legacy generic oil, not a brand label.",
+      "per100g": {
+        "calories": 884.0,
+        "proteinG": 0.0,
+        "carbsG": 0.0,
+        "fatG": 100.0,
+        "fiberG": 0.0,
+        "sodiumMg": 0.0
+      },
+      "sourceValues": {
+        "calories": 884.0,
+        "proteinG": 0.0,
+        "carbsG": 0.0,
+        "fatG": 100.0,
+        "fiberG": 0.0,
+        "sodiumMg": 0.0
+      }
+    }
+  },
+  "additionalSources": {
+    "usda": {
+      "title": "USDA National Nutrient Database for Standard Reference, Legacy Release (April 2018), NDB 04583: Oil, mustard",
+      "publisher": "US Department of Agriculture, Agricultural Research Service",
+      "url": "https://fdc.nal.usda.gov/food-details/172337/nutrients",
+      "downloadUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Leg_ASC.zip",
+      "usageUrl": "https://catalog.data.gov/dataset/usda-national-nutrient-database-for-standard-reference-legacy-release",
+      "accessedAt": "2026-12-08",
+      "sha256": "79705f75a7306d0910ad16dd4d66a5caf602dad528b99b77c7a510bfaf3d6e14",
+      "basis": "Per 100 g edible food; legacy reference, not a current product label. Public-domain/CC0 data."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Haul-E",
+  "description": "Personal meal-planning and deterministic food-inventory web application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
